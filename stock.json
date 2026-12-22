@@ -1,25 +1,27 @@
 {
   "_readme": "Edit price, stock, description, and color. Keep the shirt IDs exactly as they are. stock = quantity left; 0 means sold out.",
-  "updated": "2026-10-07",
+  "updated": "2026-12-22",
   "currency": "EG",
+  "orders": "https://drop.hwar-brand.workers.dev",
+  "whatsapp": "",
   "shirts": {
     "HW-001": {
       "price": 100,
       "stock": 23,
-      "description": "HWAR-TEST-SHIRT-10",
-      "color": "Olive"
+      "description": "Washed olive tee. Small print on the chest, faded skyline along the hem. On the back: a masked man on a desert road, with power lines and palm trees behind him.",
+      "color": "Washed olive"
     },
     "HW-002": {
       "price": 144,
       "stock": 34,
-      "description": "HWAR-TEST-SHIRT-2",
+      "description": "Heavyweight black tee. Silver spider on the chest, katakana down the side and a web at the hem. On the back: a red and blue hero mid-swing.",
       "color": "Black"
     },
     "HW-003": {
       "price": 233,
       "stock": 12,
-      "description": "HWAR-TEST-SHIRT-3",
-      "color": "TEST"
+      "description": "Deep plum tee. “Midnight Dreams” on the chest and a small tag print at the hem. On the back: a neon street at night, with “Late nights, bright lights” underneath.",
+      "color": "Deep plum"
     }
   }
 }
